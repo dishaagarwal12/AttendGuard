@@ -1,0 +1,63 @@
+{
+  "users": [
+    {
+      "id": "1809f48e-c57a-4f90-aa76-c0c905eac4c3",
+      "name": "Shruti",
+      "email": "shruti@example.com",
+      "passwordHash": "$2a$10$RJGP5pQoY1IjEMEsPRYB.efBh22VlM9FGXLhdSWiy6qmitqah8N52",
+      "createdAt": "2026-02-04T18:31:50.559Z"
+    },
+    {
+      "id": "9540c709-4cc4-4e64-8449-edd783e5f82b",
+      "name": "Anmol Agrawal",
+      "email": "anmol0498@gmail.com",
+      "passwordHash": "$2a$10$Dcd4RVbn6H3bwoIPkv3n5.jE//RkekqYE1u5EjAJpfV6w4.P9LC7m",
+      "createdAt": "2026-02-04T18:34:40.220Z"
+    },
+    {
+      "id": "818c521b-7672-4e77-9c3c-f08ca69f8360",
+      "name": "Disha Agarwal",
+      "email": "dishaagarwal1221@gmail.com",
+      "passwordHash": "$2a$10$co3mE4YrsttHX2LRl7ilReg.A7rkFpDi7Oqckrc19AJhyO.YeW6MW",
+      "createdAt": "2026-02-05T15:03:11.497Z"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "122e55bc-bf0a-457a-bf5f-bf47f94996cf",
+      "userId": "1809f48e-c57a-4f90-aa76-c0c905eac4c3",
+      "subjectName": "Math",
+      "totalClasses": 10,
+      "attendedClasses": 7,
+      "createdAt": "2026-02-04T18:31:55.082Z",
+      "updatedAt": "2026-02-04T18:31:55.082Z"
+    },
+    {
+      "id": "b0acc623-06e7-4664-8e93-6666efccd7e0",
+      "userId": "9540c709-4cc4-4e64-8449-edd783e5f82b",
+      "subjectName": "Database management",
+      "totalClasses": 3,
+      "attendedClasses": 2,
+      "createdAt": "2026-02-04T18:35:06.256Z",
+      "updatedAt": "2026-02-04T18:35:06.256Z"
+    },
+    {
+      "id": "69960ea6-b905-41a8-8a5b-4919f1ce162a",
+      "userId": "818c521b-7672-4e77-9c3c-f08ca69f8360",
+      "subjectName": "Math",
+      "totalClasses": 41,
+      "attendedClasses": 23,
+      "createdAt": "2026-02-05T15:04:26.020Z",
+      "updatedAt": "2026-02-05T15:04:26.020Z"
+    },
+    {
+      "id": "6adc86c5-3c32-4a05-b5ec-9f5c9b82eb22",
+      "userId": "818c521b-7672-4e77-9c3c-f08ca69f8360",
+      "subjectName": "english",
+      "totalClasses": 7,
+      "attendedClasses": 2,
+      "createdAt": "2026-02-05T15:05:31.202Z",
+      "updatedAt": "2026-02-05T15:05:31.202Z"
+    }
+  ]
+}

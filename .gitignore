@@ -1,0 +1,19 @@
+# Node
+node_modules/
+
+# Environment files
+.env
+
+# MongoDB (DO NOT COMMIT)
+backend/mongodb/
+backend/*.tgz
+*.tgz
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
